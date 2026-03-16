@@ -1,61 +1,36 @@
-# System.Habit 
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-A modern, tech-themed habit tracker designed to help you build and maintain daily routines. Built with **Next.js**, **React**, and **Tailwind CSS**.
+## Getting Started
 
-Featuring a sleek "restrained tech" glassmorphic UI, rich data visualizations, and privacy-first local storage, System.Habit treats your routines as vital telemetry to monitor, analyze, and optimize.
+First, run the development server:
 
-## ✨ Features
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-- **Cyber-Aesthetic Dashboard**: Track your daily routines with a beautiful card-based layout featuring deep slate and cyan accents.
-- **Activity Heatmap**: Visualize your 30-day consistency with a GitHub-style contribution graph.
-- **Dynamic Stats Engine**: Deep dive into your performance with `recharts`-powered multi-line charts and pie graphs.
-- **Streak Tracking**: Built-in system to automatically measure and calculate your unbroken habit chains.
-- **Privacy First (Local Storage)**: All your data is kept exclusively on-device in the browser cache. Zero external databases or trackers.
-- **Data Portability**: Full JSON payload export and import capabilities to backup your data or migrate between devices.
-- **Fluid Animations**: High-performance layout transitions and micro-interactions provided by `framer-motion`.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## 🛠️ Tech Stack
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-- **Framework**: [Next.js](https://nextjs.org/) (App Router paradigm)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/)
-- **Visualization**: [Recharts](https://recharts.org/)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Dates**: [`date-fns`](https://date-fns.org/)
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## 🚀 Getting Started
+## Learn More
 
-1. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+To learn more about Next.js, take a look at the following resources:
 
-2. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-3. **Open the App:** Navigate to [http://localhost:3000](http://localhost:3000) with your browser.
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## 📦 Ready for Deployment (Vercel)
+## Deploy on Vercel
 
-System.Habit is designed to be effortlessly deployed to production. Since it acts essentially as an advanced Static Site (using purely client-side React and `localStorage`), there are **zero external databases, API keys, or backend configs** needed.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-The easiest way to deploy is via [Vercel](https://vercel.com/new):
-
-1. Commit and push this codebase to a GitHub, GitLab, or Bitbucket repository.
-2. Log into [Vercel](https://vercel.com/) and create a "New Project".
-3. Import your repository. 
-4. Leave all settings exactly on their default values (Vercel automatically detects Next.js optimizations).
-5. Click **Deploy**.
-
-Within 60 seconds, your application will be live globally to the world, ready for personal use.
-
-## 📁 Architecture
-
-- `/app/page.tsx` - Main active dashboard and CRUD logic.
-- `/app/stats/page.tsx` - Recharts visualizations bridging from localStorage.
-- `/app/data/page.tsx` - Raw `.json` Blob exporter / FileReader overrides.
-- `/app/settings/page.tsx` - Configuration toggles.
-- `/components/Navigation.tsx` - Abstracted layout wrapper (responsive desktop sidebar / mobile bottom nav).
-
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

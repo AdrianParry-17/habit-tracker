@@ -6,7 +6,7 @@ import type { NextRequest } from 'next/server';
 // For a standard Next.js deployment or simple client-heavy app, this provides an adequate basic shield.
 const rateLimitMap = new Map<string, { count: number; timestamp: number }>();
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   // Extract the IP address from the request
   const ip = request.headers.get('x-forwarded-for') ?? '127.0.0.1';
   
